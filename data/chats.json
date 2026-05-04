@@ -1,0 +1,20 @@
+[
+    {
+        "id": "69f647ef1657a0.76542632",
+        "user_id": "69f5cea8975639.12588682",
+        "username": "admin",
+        "messages": [
+            {
+                "id": "69f647ef165736.05685820",
+                "sender": "user",
+                "text": "hi",
+                "created_at": "2026-05-02 18:52:31"
+            }
+        ],
+        "status": "resolved",
+        "unread_admin": 0,
+        "unread_user": 0,
+        "created_at": "2026-05-02 18:52:31",
+        "updated_at": "2026-05-02 19:28:52"
+    }
+]

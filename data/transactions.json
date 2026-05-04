@@ -1,0 +1,34 @@
+[
+    {
+        "user_id": "69f5cea8975639.12588682",
+        "type": "credit",
+        "amount": 5888,
+        "description": "Deposit approved via Bank Transfer",
+        "id": "69f6483b684b57.41939971",
+        "created_at": "2026-05-02 18:53:47"
+    },
+    {
+        "user_id": "69f5cea8975639.12588682",
+        "type": "credit",
+        "amount": 50,
+        "description": "Ad reward: Cashli Premium Membership",
+        "id": "69f6fff4eaf396.88464106",
+        "created_at": "2026-05-03 07:57:40"
+    },
+    {
+        "user_id": "69f5cea8975639.12588682",
+        "type": "credit",
+        "amount": 30,
+        "description": "Ad reward: EarnMore Investment Platform",
+        "id": "69f70207758e91.13625311",
+        "created_at": "2026-05-03 08:06:31"
+    },
+    {
+        "user_id": "69f70ce5d08ab1.67718259",
+        "type": "credit",
+        "amount": 200,
+        "description": "Task reward: Follow us on Instagram",
+        "id": "69f77ea2490942.52280139",
+        "created_at": "2026-05-03 16:58:10"
+    }
+]

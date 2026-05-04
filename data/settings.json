@@ -1,0 +1,16 @@
+{
+    "site_name": "EarnZone",
+    "whatsapp_number": "+92300000000",
+    "whatsapp_group_1": "https://chat.whatsapp.com/example1",
+    "whatsapp_group_2": "https://chat.whatsapp.com/example2",
+    "telegram_link": "https://t.me/earnzone",
+    "email": "support@earnzone.com",
+    "jazzcash_number": "03XX-XXXXXXX",
+    "easypaisa_number": "03XX-XXXXXXX",
+    "bank_name": "Bank Name",
+    "bank_account": "0000-0000-0000",
+    "usdt_wallet": "Contact admin for USDT TRC20 address",
+    "notice": "Welcome to EarnZone! Watch ads and complete tasks to earn real money.",
+    "min_deposit": 100,
+    "referral_reward": 50
+}

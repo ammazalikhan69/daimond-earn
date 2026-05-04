@@ -1,0 +1,30 @@
+[
+    {
+        "name": "Easypaisa",
+        "type": "mobile_wallet",
+        "account": "",
+        "logo_type": "easypaisa",
+        "logo_image": "",
+        "color": "#6366f1",
+        "currency": "PKR",
+        "rate": 1,
+        "min_amount": 100,
+        "max_amount": 50000,
+        "fixed_charge": 0,
+        "percent_charge": 0,
+        "qr_code": "",
+        "instructions": "",
+        "instructions_html": "",
+        "unic_form_name": "Transaction ID",
+        "extra_fields": [
+            {
+                "label": "Account name",
+                "required": true
+            }
+        ],
+        "enabled": true,
+        "id": "pm_4cad9f46",
+        "order": 0,
+        "created_at": "2026-05-03 16:22:40"
+    }
+]

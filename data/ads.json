@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ad001",
+    "title": "Cashli Premium Membership",
+    "url": "https://example.com/ad1",
+    "reward": 50,
+    "timer": 15,
+    "status": "active",
+    "created_at": "2024-01-01 00:00:00"
+  },
+  {
+    "id": "ad002",
+    "title": "EarnMore Investment Platform",
+    "url": "https://example.com/ad2",
+    "reward": 30,
+    "timer": 10,
+    "status": "active",
+    "created_at": "2024-01-01 00:00:00"
+  },
+  {
+    "id": "ad003",
+    "title": "Daily Profit App – Download Now",
+    "url": "https://example.com/ad3",
+    "reward": 75,
+    "timer": 20,
+    "status": "active",
+    "created_at": "2024-01-01 00:00:00"
+  },
+  {
+    "id": "ad004",
+    "title": "Crypto Wallet Signup Bonus",
+    "url": "https://example.com/ad4",
+    "reward": 100,
+    "timer": 30,
+    "status": "active",
+    "created_at": "2024-01-01 00:00:00"
+  }
+]
